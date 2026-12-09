@@ -1,0 +1,22 @@
+[component]
+name = "SigmaOS-nmudiff"
+kind = "library"
+version = "0.1.0"
+format = "rust"
+id = "nmudiff"
+license = "GPL-3.0-or-later"
+description = "nmudiff-compatible Debian metadata differ: deb822/.dsc/.changes parser with multiline Files/Checksums fields, field-level diff (added/removed/changed), file-list row comparison"
+
+[component.metadata]
+category = "packaging"
+branch = "main"
+docs = "README.md"
+
+[contract]
+provides = ["nmudiff", "sigmaos-nmudiff"]
+depends_on = []
+
+[maturity]
+status = "stable"
+test_evidence = "cargo test: 8 unit tests green; clippy -D warnings clean; fmt clean"
+next_milestone = "changelog-entry comparison; remote .dsc fetching; --json output"
