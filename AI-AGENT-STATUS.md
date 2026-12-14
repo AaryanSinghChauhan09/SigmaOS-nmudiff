@@ -10,9 +10,9 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Description:** nmudiff-compatible Debian metadata differ: deb822/.dsc/.changes parser with multiline Files/Checksums fields, field-level diff (added/removed/changed), file-list row comparison
 - **Implementation:** Rust crate — 2 source file(s), ~466 LOC
 - **Language:** rust · **Maturity:** stable
-- **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** Initial component: SigmaOS-nmudiff (2026-12-09)
-- **Working tree:** 2 uncommitted change(s)
+- **Tests:** no `tests/` dir · **CI workflows:** 2
+- **Last commit:** docs: add current working and connection status (2026-12-12)
+- **Working tree:** clean
 
 ## Connection status
 
