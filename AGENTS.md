@@ -24,3 +24,7 @@ cargo fmt --check
   (exactly one leading whitespace stripped).
 - `diff_control`: case-insensitive field matching; `Files`/`Checksums-*`
   compared as filename→entry maps reporting +added/-removed/~changed.
+
+## Repository Skill
+
+- Read `.agents/skills/sigmaos-nmudiff-maintenance/SKILL.md` before changing code, tests, manifests, or documentation.
