@@ -26,6 +26,8 @@ esac
 dpkg-deb -x "$DEB" "$WORK/root"
 [ -x "$WORK/root/usr/bin/sigmaos-nmudiff" ]     || { echo "FAIL: sigmaos-nmudiff binary missing/not executable" >&2; exit 1; }
 [ -f "$WORK/root/usr/share/doc/sigmaos-nmudiff/copyright" ]     || { echo "FAIL: copyright missing" >&2; exit 1; }
+[ -f "$WORK/root/usr/share/doc/sigmaos-nmudiff/changelog.Debian.gz" ] \
+    || { echo "FAIL: changelog.Debian.gz missing" >&2; exit 1; }
 
 "$WORK/root/usr/bin/sigmaos-nmudiff" --help >/dev/null     || { echo "FAIL: packaged binary --help failed" >&2; exit 1; }
 
