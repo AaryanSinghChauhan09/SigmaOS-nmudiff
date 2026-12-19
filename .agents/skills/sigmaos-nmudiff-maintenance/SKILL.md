@@ -1,6 +1,6 @@
 ---
 name: sigmaos-nmudiff-maintenance
-description: Maintain SigmaOS-nmudiff (packaging): nmudiff-compatible Debian metadata differ: deb822/.dsc/.changes parser with multiline Files/Checksums fields, field-level diff (added/removed/changed), file-list row comparison
+description: "Maintain SigmaOS-nmudiff (packaging): nmudiff-compatible Debian metadata differ: deb822/.dsc/.changes parser with multiline Files/Checksums fields, field-level diff (added/removed/changed), file-list row comparison"
 ---
 
 # SigmaOS-nmudiff Maintenance & Parity Skill
