@@ -24,6 +24,16 @@ nmudiff old.dsc new.dsc
 `parse_deb822`, `parse_file_list`, `diff_control`, `render_diff`,
 `FieldDiff`, `DiffKind`.
 
+## Packaging
+
+`scripts/build-deb.sh` builds the binary with cargo and packs it as
+`sigmaos-nmudiff_<ver>_<arch>.deb` via `dpkg-deb` for the SigmaOS Debian
+overlay (`SigmaOS-pkgs-deb`, suite `trixie-sigmaos`). The binary
+installs as `/usr/bin/sigmaos-nmudiff` — never the upstream archive name — so
+it cannot collide with the corresponding Debian package.
+`tests/build-deb.sh` verifies the package. Flags: `--debug`,
+`--output=DIR`, `--version=VER` (default `0.1.0-1` from `Cargo.toml`).
+
 ## See Also
 
 - SigmaOS-uscan — debian/watch upstream scanner
