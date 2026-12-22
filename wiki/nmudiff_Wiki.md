@@ -6,7 +6,7 @@ nmudiff-compatible Debian metadata differ: deb822/.dsc/.changes parser with mult
 
 SigmaOS-nmudiff is a SigmaOS component. **Kind:** library · **Category:** packaging
 
-**Provides:** `nmudiff` `sigmaos-nmudiff`
+**Provides:** `nmudiff`, `sigmaos-nmudiff`
 
 **Depends on:** (none)
 
