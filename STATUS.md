@@ -15,7 +15,7 @@
 
 ## Contract
 
-- Provides:  nmudiff  sigmaos-nmudiff
+- Provides:  `nmudiff`, `sigmaos-nmudiff`
 - Depends on:  
 - Interconnect hook: `tools-sigmaos.sh`
 
