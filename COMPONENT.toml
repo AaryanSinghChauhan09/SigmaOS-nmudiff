@@ -17,6 +17,6 @@ provides = ["nmudiff", "sigmaos-nmudiff"]
 depends_on = []
 
 [maturity]
-status = "stable"
+status = "Stable"
 test_evidence = "cargo test: 8 unit tests green; clippy -D warnings clean; fmt clean; tests/build-deb.sh PASS"
 next_milestone = "changelog-entry comparison; remote .dsc fetching; --json output"

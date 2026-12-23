@@ -9,10 +9,10 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Component:** SigmaOS-nmudiff
 - **Description:** nmudiff-compatible Debian metadata differ: deb822/.dsc/.changes parser with multiline Files/Checksums fields, field-level diff (added/removed/changed), file-list row comparison
 - **Implementation:** Rust — 2 source file(s), ~466 LOC + 3 shell script(s), ~133 LOC
-- **Language:** rust · **Maturity:** stable
+- **Language:** rust · **Maturity:** Stable
 - **Tests:** `tests/` present · **CI workflows:** 2
 - **Last commit:** chore: sync Cargo.toml description from component manifest (2026-12-22)
-- **Working tree:** clean
+- **Working tree:** 1 uncommitted change(s)
 
 ## Connection status
 
@@ -25,7 +25,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 ## What's next
 
-- **Declared maturity:** `stable`
+- **Declared maturity:** `Stable`
 - **Next milestone:** changelog-entry comparison; remote .dsc fetching; --json output
 - **Test evidence:** cargo test: 8 unit tests green; clippy -D warnings clean; fmt clean; tests/build-deb.sh PASS
 - Declared next milestone: changelog-entry comparison; remote .dsc fetching; --json output

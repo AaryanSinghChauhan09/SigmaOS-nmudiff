@@ -55,7 +55,7 @@ GPL-3.0-or-later, SigmaOS identity, no upstream references, fail-fast, secure de
 
 ## What's next
 
-- **Declared maturity:** `stable`
+- **Declared maturity:** `Stable`
 - **Next milestone:** changelog-entry comparison; remote .dsc fetching; --json output
 - **Test evidence:** cargo test: 8 unit tests green; clippy -D warnings clean; fmt clean; tests/build-deb.sh PASS
 - Declared next milestone: changelog-entry comparison; remote .dsc fetching; --json output
