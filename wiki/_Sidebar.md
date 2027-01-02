@@ -1,6 +1,6 @@
 ## SigmaOS-nmudiff
 
-- [Home](Home.md) — SigmaOS-nmudiff Wiki
+- [Home](Home.md)
 - [nmudiff_Wiki](nmudiff_Wiki.md) — SigmaOS-nmudiff Component Wiki
 
 ## Fleet
