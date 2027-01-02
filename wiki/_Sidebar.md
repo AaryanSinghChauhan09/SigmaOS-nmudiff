@@ -1,6 +1,7 @@
 ## SigmaOS-nmudiff
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-nmudiff — Development Plan
 - [nmudiff_Wiki](nmudiff_Wiki.md) — SigmaOS-nmudiff Component Wiki
 
 ## Fleet
